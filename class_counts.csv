@@ -1,0 +1,6 @@
+class_name,train,val,test
+Bacterial pneumonia,1205,401,403
+COVID-19,1211,404,407
+Normal,1207,402,404
+Tuberculosis,1220,406,408
+Viral pneumonia,1204,401,403

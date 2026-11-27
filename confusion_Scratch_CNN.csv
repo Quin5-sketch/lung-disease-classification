@@ -1,0 +1,6 @@
+true_class,Bacterial pneumonia,COVID-19,Normal,Tuberculosis,Viral pneumonia
+Bacterial pneumonia,220,17,16,2,148
+COVID-19,21,333,0,44,9
+Normal,48,59,229,4,64
+Tuberculosis,0,11,0,396,1
+Viral pneumonia,100,12,17,0,274
